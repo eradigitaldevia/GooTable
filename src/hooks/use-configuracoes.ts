@@ -93,6 +93,7 @@ export type ConfigPayload =
       delivery_ativo: boolean;
       delivery_retirada_ativa: boolean;
       delivery_slug: string | null;
+      delivery_whatsapp: string | null;
       delivery_taxa_entrega: number;
       delivery_pedido_minimo: number;
       delivery_tempo_estimado_min: number;

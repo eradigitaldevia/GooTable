@@ -1,3 +1,3 @@
 
 - [x] Renomear marca GooMesa → GooTable com novo logo
-- [ ] Campo WhatsApp de atendimento em Configurações > Delivery — aguardando autorização para incluir `src/hooks/use-configuracoes.ts` além dos três arquivos aprovados.
+- [x] Campo WhatsApp de atendimento em Configurações > Delivery — quatro arquivos autorizados; edição verificada no navegador e persistência validada com dados simulados, sem alterar dados reais.

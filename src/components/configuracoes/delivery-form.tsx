@@ -10,6 +10,7 @@ export interface DeliveryFormValues {
   delivery_ativo: boolean;
   delivery_retirada_ativa: boolean;
   delivery_slug: string;
+  delivery_whatsapp: string;
   delivery_taxa_entrega: string;
   delivery_pedido_minimo: string;
   delivery_tempo_estimado_min: string;
@@ -111,6 +112,22 @@ export function DeliveryForm({
               </Button>
             </div>
           )}
+        </div>
+
+        <div className="space-y-1">
+          <Label htmlFor="delivery-whatsapp">WhatsApp de atendimento (Delivery)</Label>
+          <Input
+            id="delivery-whatsapp"
+            type="tel"
+            value={values.delivery_whatsapp}
+            onChange={(e) => onChange({ delivery_whatsapp: e.target.value })}
+            placeholder="Ex.: (88) 99999-9999"
+            maxLength={30}
+            aria-describedby="delivery-whatsapp-ajuda"
+          />
+          <p id="delivery-whatsapp-ajuda" className="text-xs text-muted-foreground">
+            Número exibido ao cliente na tela de acompanhamento para tirar dúvidas sobre o pedido.
+          </p>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">

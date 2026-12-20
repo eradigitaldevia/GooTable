@@ -106,6 +106,7 @@ function Configuracoes() {
     delivery_ativo: false,
     delivery_retirada_ativa: true,
     delivery_slug: "" as string,
+    delivery_whatsapp: "" as string,
     delivery_taxa_entrega: "" as string,
     delivery_pedido_minimo: "" as string,
     delivery_tempo_estimado_min: "45" as string,
@@ -184,6 +185,7 @@ function Configuracoes() {
       delivery_ativo: (restaurante as any).delivery_ativo ?? false,
       delivery_retirada_ativa: (restaurante as any).delivery_retirada_ativa ?? true,
       delivery_slug: (restaurante as any).delivery_slug ?? "",
+      delivery_whatsapp: (restaurante as any).delivery_whatsapp ?? "",
       delivery_taxa_entrega:
         (restaurante as any).delivery_taxa_entrega != null
           ? String((restaurante as any).delivery_taxa_entrega)
@@ -292,6 +294,7 @@ function Configuracoes() {
       delivery_ativo: (restaurante as any).delivery_ativo ?? false,
       delivery_retirada_ativa: (restaurante as any).delivery_retirada_ativa ?? true,
       delivery_slug: (restaurante as any).delivery_slug ?? "",
+      delivery_whatsapp: (restaurante as any).delivery_whatsapp ?? "",
       delivery_taxa_entrega:
         (restaurante as any).delivery_taxa_entrega != null
           ? String((restaurante as any).delivery_taxa_entrega)
@@ -364,6 +367,7 @@ function Configuracoes() {
       "delivery_ativo",
       "delivery_retirada_ativa",
       "delivery_slug",
+      "delivery_whatsapp",
       "delivery_taxa_entrega",
       "delivery_pedido_minimo",
       "delivery_tempo_estimado_min",
@@ -627,6 +631,7 @@ function Configuracoes() {
         delivery_ativo: f.delivery_ativo,
         delivery_retirada_ativa: f.delivery_retirada_ativa,
         delivery_slug: slug,
+        delivery_whatsapp: f.delivery_whatsapp.trim() || null,
         delivery_taxa_entrega: taxa,
         delivery_pedido_minimo: minimo,
         delivery_tempo_estimado_min: tempo,
@@ -957,6 +962,7 @@ function Configuracoes() {
               delivery_ativo: form.delivery_ativo,
               delivery_retirada_ativa: form.delivery_retirada_ativa,
               delivery_slug: form.delivery_slug,
+              delivery_whatsapp: form.delivery_whatsapp,
               delivery_taxa_entrega: form.delivery_taxa_entrega,
               delivery_pedido_minimo: form.delivery_pedido_minimo,
               delivery_tempo_estimado_min: form.delivery_tempo_estimado_min,
